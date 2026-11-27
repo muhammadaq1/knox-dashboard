@@ -99,10 +99,11 @@ async function fetchTranscriptViaInvidious(videoId) {
 async function fetchTranscript(videoId) {
   const direct = await fetchTranscriptDirect(videoId).catch(() => null);
   if (direct) return direct;
+  if (process.env.VERCEL) return null; // serverless time budget: skip the slow mirror fallback
   return fetchTranscriptViaInvidious(videoId).catch(() => null);
 }
 async function fetchTranscriptDirect(videoId) {
-  const html = await fetchText('https://www.youtube.com/watch?v=' + videoId, 15000);
+  const html = await fetchText('https://www.youtube.com/watch?v=' + videoId, 9000);
   if (!html) return null;
   const m = html.match(/"captionTracks":(\[[\s\S]*?\])\s*,\s*"(?:translationLanguages|audioTracks)"/) || html.match(/"captionTracks":(\[[\s\S]*?\])/);
   if (!m) return null;
