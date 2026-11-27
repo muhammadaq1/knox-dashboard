@@ -1,0 +1,3503 @@
+[
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 10 Pro XL",
+  "modelCode": "G45RY",
+  "chipset": "Google Tensor G5",
+  "androidLaunch": "Android 16",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel Fold",
+  "modelCode": "G9FPL",
+  "chipset": "Google Tensor G2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 6",
+  "modelCode": "GB7N6",
+  "chipset": "Google Tensor G1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 8 Pro",
+  "modelCode": "GC3VE",
+  "chipset": "Google Tensor G3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 9 Pro",
+  "modelCode": "GEC77",
+  "chipset": "Google Tensor G4",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 10 Pro",
+  "modelCode": "GEHN3",
+  "chipset": "Google Tensor G5",
+  "androidLaunch": "Android 16",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 9 Pro Fold",
+  "modelCode": "GGH2X",
+  "chipset": "Google Tensor G4",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 10",
+  "modelCode": "GK2MP",
+  "chipset": "Google Tensor G5",
+  "androidLaunch": "Android 16",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 8a",
+  "modelCode": "GKV4X",
+  "chipset": "Google Tensor G3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 8",
+  "modelCode": "GKWS6",
+  "chipset": "Google Tensor G3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 6 Pro",
+  "modelCode": "GLU0G",
+  "chipset": "Google Tensor G1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 7 Pro",
+  "modelCode": "GP4BC",
+  "chipset": "Google Tensor G2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 9a",
+  "modelCode": "GTF7P",
+  "chipset": "Google Tensor G4",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 9",
+  "modelCode": "GUR25",
+  "chipset": "Google Tensor G4",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 7",
+  "modelCode": "GVU6C",
+  "chipset": "Google Tensor G2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 7a",
+  "modelCode": "GWKK3",
+  "chipset": "Google Tensor G2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 6a",
+  "modelCode": "GX7AS",
+  "chipset": "Google Tensor G1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Google Pixel",
+  "name": "Pixel 9 Pro XL",
+  "modelCode": "GZC4K",
+  "chipset": "Google Tensor G4",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X8c",
+  "modelCode": "ABR-LX1",
+  "chipset": "Snapdragon 685",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X9b / Magic6 Lite",
+  "modelCode": "ALI-NX1",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X7c",
+  "modelCode": "ALT-LX1",
+  "chipset": "Snapdragon 685",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 200 Smart",
+  "modelCode": "ALT-NX1",
+  "chipset": "Snapdragon 4 Gen 2",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor Magic4 Lite",
+  "modelCode": "ANY-LX1",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X9 5G",
+  "modelCode": "ANY-NX1",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X9c",
+  "modelCode": "BRP-NX1",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor Magic6 Pro",
+  "modelCode": "BVL-N49",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X7b",
+  "modelCode": "CLK-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X7b 5G",
+  "modelCode": "CLK-NX1",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X7",
+  "modelCode": "CMA-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X8a",
+  "modelCode": "CRT-LX1",
+  "chipset": "Helio G88",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 90 Lite",
+  "modelCode": "CRT-NX1",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 400",
+  "modelCode": "DNY-NX9",
+  "chipset": "Snapdragon 7 Gen 3",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 200",
+  "modelCode": "ELI-NX9",
+  "chipset": "Snapdragon 7 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 200 Pro",
+  "modelCode": "ELP-NX9",
+  "chipset": "Snapdragon 8s Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 70",
+  "modelCode": "FNE-NX9",
+  "chipset": "Snapdragon 778G+",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X6b",
+  "modelCode": "JDY-LX1",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor Magic4 Pro",
+  "modelCode": "LGE-NX9",
+  "chipset": "Snapdragon 8 Gen 1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X8b",
+  "modelCode": "LLY-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 200 Lite",
+  "modelCode": "LLY-NX1",
+  "chipset": "Dimensity 6080",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 50",
+  "modelCode": "NTH-NX9",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor Magic5 Pro",
+  "modelCode": "PGT-N19",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor Magic7 Pro",
+  "modelCode": "PTP-N49",
+  "chipset": "Snapdragon 8 Elite",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor 90",
+  "modelCode": "REA-NX9",
+  "chipset": "Snapdragon 7 Gen 1",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X7a",
+  "modelCode": "RKY-LX1",
+  "chipset": "Helio G37",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X9a 5G",
+  "modelCode": "RMO-NX1",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X8",
+  "modelCode": "TFY-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor Magic V2",
+  "modelCode": "VER-N49",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X6",
+  "modelCode": "VNE-LX1",
+  "chipset": "Helio G25",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X6a",
+  "modelCode": "WDY-LX1",
+  "chipset": "Helio G36",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Honor",
+  "name": "Honor X5 Plus",
+  "modelCode": "WOD-LX1",
+  "chipset": "Helio G36",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P50",
+  "modelCode": "ABR-LX9",
+  "chipset": "Snapdragon 888 4G",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Pura 70",
+  "modelCode": "ADY-LX9",
+  "chipset": "Kirin 9010",
+  "androidLaunch": "EMUI 14.2",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P40",
+  "modelCode": "ANA-NX9",
+  "chipset": "Kirin 990 5G",
+  "androidLaunch": "EMUI 10.1",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P40 Lite E",
+  "modelCode": "ART-L29",
+  "chipset": "Kirin 710F",
+  "androidLaunch": "Android 10 / EMUI 10.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 10 SE",
+  "modelCode": "BNE-LX1",
+  "chipset": "Snapdragon 680G",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Mate 50",
+  "modelCode": "CET-LX9",
+  "chipset": "Snapdragon 8+ Gen 1",
+  "androidLaunch": "EMUI 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova Y90",
+  "modelCode": "CTR-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Mate 50 Pro",
+  "modelCode": "DCO-LX9",
+  "chipset": "Snapdragon 8+ Gen 1",
+  "androidLaunch": "EMUI 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Y5p",
+  "modelCode": "DRA-LX9",
+  "chipset": "Helio P22",
+  "androidLaunch": "Android 10 / EMUI 10.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P30",
+  "modelCode": "ELE-L29",
+  "chipset": "Kirin 980",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P40 Pro",
+  "modelCode": "ELS-NX9",
+  "chipset": "Kirin 990 5G",
+  "androidLaunch": "EMUI 10.1",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova Y61",
+  "modelCode": "EVE-LX9",
+  "chipset": "Kirin 710A",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 11",
+  "modelCode": "FOA-LX9",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "EMUI 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Y9a",
+  "modelCode": "FRL-L23",
+  "chipset": "Helio G80",
+  "androidLaunch": "Android 10 / EMUI 10.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 10 Pro",
+  "modelCode": "GLA-LX1",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 11 Pro",
+  "modelCode": "GOA-LX9",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "EMUI 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Mate 20",
+  "modelCode": "HMA-L29",
+  "chipset": "Kirin 980",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P50 Pro",
+  "modelCode": "JAD-LX9",
+  "chipset": "Snapdragon 888 4G",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 9 SE",
+  "modelCode": "JLN-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P40 Lite",
+  "modelCode": "JNY-LX1",
+  "chipset": "Kirin 810",
+  "androidLaunch": "EMUI 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Mate 20 Pro",
+  "modelCode": "LYA-L29",
+  "chipset": "Kirin 980",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 11i",
+  "modelCode": "MAO-LX9",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "EMUI 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P30 Lite",
+  "modelCode": "MAR-LX1",
+  "chipset": "Kirin 710",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Y6p",
+  "modelCode": "MED-LX9",
+  "chipset": "Helio P22",
+  "androidLaunch": "Android 10 / EMUI 10.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova Y70",
+  "modelCode": "MGA-LX9",
+  "chipset": "Kirin 710A",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 9",
+  "modelCode": "NAM-LX9",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "EMUI 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova 8i",
+  "modelCode": "NEN-LX1",
+  "chipset": "Snapdragon 662",
+  "androidLaunch": "EMUI 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Mate 40 Pro",
+  "modelCode": "NOH-NX9",
+  "chipset": "Kirin 9000",
+  "androidLaunch": "EMUI 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei Y7a",
+  "modelCode": "PPA-LX3",
+  "chipset": "Kirin 710A",
+  "androidLaunch": "Android 10 / EMUI 10.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova Y91",
+  "modelCode": "STG-LX1",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "EMUI 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei P30 Pro",
+  "modelCode": "VOG-L29",
+  "chipset": "Kirin 980",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Huawei nova Y60",
+  "modelCode": "WKG-LX9",
+  "chipset": "Helio G35",
+  "androidLaunch": "EMUI 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Smart 8",
+  "modelCode": "X6525",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Smart 8 Plus",
+  "modelCode": "X6526",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 40i",
+  "modelCode": "X6528B",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 50i",
+  "modelCode": "X6531",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Smart 9",
+  "modelCode": "X6532",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 14 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 30i",
+  "modelCode": "X669",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 30 5G",
+  "modelCode": "X6711",
+  "chipset": "Dimensity 6080",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 30i",
+  "modelCode": "X6716",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Zero 30 5G",
+  "modelCode": "X6731",
+  "chipset": "Dimensity 8020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Zero 30",
+  "modelCode": "X6731B",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix GT 10 Pro",
+  "modelCode": "X6739",
+  "chipset": "Dimensity 8050",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 30 Pro",
+  "modelCode": "X678B",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 11S",
+  "modelCode": "X6812",
+  "chipset": "Helio G88",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 20",
+  "modelCode": "X6826",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 20S",
+  "modelCode": "X6827",
+  "chipset": "Helio G96",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 30",
+  "modelCode": "X6831",
+  "chipset": "Helio G88",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 30 5G",
+  "modelCode": "X6832",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 30",
+  "modelCode": "X6833B",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 30 Play",
+  "modelCode": "X6835",
+  "chipset": "Helio G37",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 40",
+  "modelCode": "X6836",
+  "chipset": "Helio G88",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 40 Pro",
+  "modelCode": "X6837",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 40X 5G",
+  "modelCode": "X6838",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 40 Pro",
+  "modelCode": "X6850",
+  "chipset": "Dimensity 7020",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 40 Pro 5G",
+  "modelCode": "X6851",
+  "chipset": "Dimensity 7020",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 40 5G",
+  "modelCode": "X6852",
+  "chipset": "Dimensity 7020",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 40",
+  "modelCode": "X6853",
+  "chipset": "Helio G99 Ultimate",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Zero 40",
+  "modelCode": "X6860",
+  "chipset": "Helio G100",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Zero 40 5G",
+  "modelCode": "X6861",
+  "chipset": "Dimensity 7300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix GT 20 Pro",
+  "modelCode": "X6871",
+  "chipset": "Dimensity 8200 Ultimate",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 50 Pro+",
+  "modelCode": "X6880",
+  "chipset": "Helio G100",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Hot 50",
+  "modelCode": "X6882",
+  "chipset": "Helio G100",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Infinix Note 8",
+  "modelCode": "X692",
+  "chipset": "Helio G80",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A3s",
+  "modelCode": "CPH1803",
+  "chipset": "Snapdragon 450",
+  "androidLaunch": "Android 8.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A5s",
+  "modelCode": "CPH1909",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 8.1",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A5 2020",
+  "modelCode": "CPH1931",
+  "chipset": "Snapdragon 665",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A9 2020",
+  "modelCode": "CPH1937",
+  "chipset": "Snapdragon 665",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A31",
+  "modelCode": "CPH2015",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A12",
+  "modelCode": "CPH2083",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A15",
+  "modelCode": "CPH2185",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A57",
+  "modelCode": "CPH2387",
+  "chipset": "Helio G35",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A17",
+  "modelCode": "CPH2471",
+  "chipset": "Helio G35",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A17k",
+  "modelCode": "CPH2473",
+  "chipset": "Helio G35",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno8 T",
+  "modelCode": "CPH2481",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A78 5G",
+  "modelCode": "CPH2483",
+  "chipset": "Dimensity 700",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno8 T 5G",
+  "modelCode": "CPH2505",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno10 Pro 5G",
+  "modelCode": "CPH2525",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A98 5G",
+  "modelCode": "CPH2529",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno10 5G",
+  "modelCode": "CPH2531",
+  "chipset": "Dimensity 7050",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A79 5G",
+  "modelCode": "CPH2557",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A78",
+  "modelCode": "CPH2565",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A58",
+  "modelCode": "CPH2577",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A38",
+  "modelCode": "CPH2579",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A18",
+  "modelCode": "CPH2591",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno11 5G",
+  "modelCode": "CPH2599",
+  "chipset": "Dimensity 8200",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno11 F 5G",
+  "modelCode": "CPH2603",
+  "chipset": "Dimensity 7050",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno11 Pro 5G",
+  "modelCode": "CPH2607",
+  "chipset": "Dimensity 8200",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno12 5G",
+  "modelCode": "CPH2625",
+  "chipset": "Dimensity 7300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno12 Pro 5G",
+  "modelCode": "CPH2629",
+  "chipset": "Dimensity 7300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A60",
+  "modelCode": "CPH2631",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno12 F 5G",
+  "modelCode": "CPH2637",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A80 5G",
+  "modelCode": "CPH2639",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Find X8 Pro",
+  "modelCode": "CPH2659",
+  "chipset": "Dimensity 9400",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A3",
+  "modelCode": "CPH2669",
+  "chipset": "Snapdragon 6s 4G Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A60 5G",
+  "modelCode": "CPH2683",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno13 5G",
+  "modelCode": "CPH2689",
+  "chipset": "Dimensity 8350",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A3 5G",
+  "modelCode": "CPH2693",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A5 Pro 5G",
+  "modelCode": "CPH2695",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno13 Pro 5G",
+  "modelCode": "CPH2697",
+  "chipset": "Dimensity 8350",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno13 F 5G",
+  "modelCode": "CPH2699",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A5",
+  "modelCode": "CPH2727",
+  "chipset": "Snapdragon 6s 4G Gen 1",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo A5 5G",
+  "modelCode": "CPH2735",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Oppo Reno14 5G",
+  "modelCode": "CPH2737",
+  "chipset": "Dimensity 8350",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C3",
+  "modelCode": "RMX2027",
+  "chipset": "Helio G70",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C15",
+  "modelCode": "RMX2195",
+  "chipset": "Snapdragon 460",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme 8 Pro",
+  "modelCode": "RMX3081",
+  "chipset": "Snapdragon 720G",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C11 2021",
+  "modelCode": "RMX3231",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Narzo 50i",
+  "modelCode": "RMX3235",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C21Y",
+  "modelCode": "RMX3261",
+  "chipset": "Unisoc T610",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Narzo 50",
+  "modelCode": "RMX3286",
+  "chipset": "Helio G96",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme 8 5G",
+  "modelCode": "RMX3381",
+  "chipset": "Dimensity 700",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme 9 Pro+",
+  "modelCode": "RMX3393",
+  "chipset": "Dimensity 920",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Narzo 50A",
+  "modelCode": "RMX3430",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C31",
+  "modelCode": "RMX3501",
+  "chipset": "Unisoc T612",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C35",
+  "modelCode": "RMX3511",
+  "chipset": "Unisoc T616",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Narzo 50A Prime",
+  "modelCode": "RMX3516",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Narzo 50 5G",
+  "modelCode": "RMX3571",
+  "chipset": "Dimensity 810",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C30",
+  "modelCode": "RMX3581",
+  "chipset": "Unisoc T612",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C33",
+  "modelCode": "RMX3624",
+  "chipset": "Unisoc T612",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme 10",
+  "modelCode": "RMX3636",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C55",
+  "modelCode": "RMX3710",
+  "chipset": "Helio G88",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Narzo 60 5G",
+  "modelCode": "RMX3750",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C53",
+  "modelCode": "RMX3760",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C51s",
+  "modelCode": "RMX3765",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C67 5G",
+  "modelCode": "RMX3782",
+  "chipset": "Dimensity 6100+",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C51",
+  "modelCode": "RMX3830",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme Note 50",
+  "modelCode": "RMX3834",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme 12 Pro+",
+  "modelCode": "RMX3840",
+  "chipset": "Snapdragon 7s Gen 2",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme 12 Pro",
+  "modelCode": "RMX3842",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C67",
+  "modelCode": "RMX3890",
+  "chipset": "Snapdragon 685",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C65",
+  "modelCode": "RMX3910",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C61",
+  "modelCode": "RMX3933",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C63 / Note 60",
+  "modelCode": "RMX3939",
+  "chipset": "Unisoc Tiger T612",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C75",
+  "modelCode": "RMX3941",
+  "chipset": "Helio G92 Max",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C63 5G",
+  "modelCode": "RMX3950",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Realme",
+  "name": "Realme C65 5G",
+  "modelCode": "RMX3997",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A01 Core",
+  "modelCode": "SM-A013F",
+  "chipset": "MediaTek MT6739",
+  "androidLaunch": "Android 10 Go",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A01 (A015)",
+  "modelCode": "SM-A015F",
+  "chipset": "Snapdragon 439",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A01",
+  "modelCode": "SM-A016F",
+  "chipset": "Snapdragon 439",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A02",
+  "modelCode": "SM-A022F",
+  "chipset": "MediaTek MT6739W",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A02s",
+  "modelCode": "SM-A025F",
+  "chipset": "Snapdragon 450",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A03 Core",
+  "modelCode": "SM-A032F",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A03",
+  "modelCode": "SM-A035F",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A03s",
+  "modelCode": "SM-A037F",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A04e",
+  "modelCode": "SM-A042F",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A04",
+  "modelCode": "SM-A045F",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A04s",
+  "modelCode": "SM-A047F",
+  "chipset": "Exynos 850",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A05",
+  "modelCode": "SM-A055F",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A05s",
+  "modelCode": "SM-A057F",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A06",
+  "modelCode": "SM-A065F",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A06 5G",
+  "modelCode": "SM-A066B",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A07",
+  "modelCode": "SM-A075F",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A10",
+  "modelCode": "SM-A105F",
+  "chipset": "Exynos 7884",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "U1–U8"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A11",
+  "modelCode": "SM-A115F",
+  "chipset": "Snapdragon 450",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A12",
+  "modelCode": "SM-A125F",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A12 Nacho",
+  "modelCode": "SM-A127F",
+  "chipset": "Exynos 850",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A13",
+  "modelCode": "SM-A135F",
+  "chipset": "Exynos 850",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A13 5G",
+  "modelCode": "SM-A136B",
+  "chipset": "Dimensity 700",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A13 (MTK)",
+  "modelCode": "SM-A137F",
+  "chipset": "Helio G80",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A14",
+  "modelCode": "SM-A145F",
+  "chipset": "Exynos 850 / Helio G80",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A14 5G",
+  "modelCode": "SM-A146B",
+  "chipset": "Dimensity 700 / Exynos 1330",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A15",
+  "modelCode": "SM-A155F",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A15 5G",
+  "modelCode": "SM-A156B",
+  "chipset": "Dimensity 6100+",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A16",
+  "modelCode": "SM-A165F",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A16 5G",
+  "modelCode": "SM-A166B",
+  "chipset": "Dimensity 6300 / Exynos 1330",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A17",
+  "modelCode": "SM-A175F",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A17 5G",
+  "modelCode": "SM-A176B",
+  "chipset": "Exynos 1330",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A20",
+  "modelCode": "SM-A205F",
+  "chipset": "Exynos 7884",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "U1–U8"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A21s",
+  "modelCode": "SM-A217F",
+  "chipset": "Exynos 850",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A22",
+  "modelCode": "SM-A225F",
+  "chipset": "Helio G80",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A22 5G",
+  "modelCode": "SM-A226B",
+  "chipset": "Dimensity 700",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A23",
+  "modelCode": "SM-A235F",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A23 5G",
+  "modelCode": "SM-A236B",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A24",
+  "modelCode": "SM-A245F",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A25 5G",
+  "modelCode": "SM-A256B",
+  "chipset": "Exynos 1280",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A26 5G",
+  "modelCode": "SM-A266B",
+  "chipset": "Exynos 1380",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A30",
+  "modelCode": "SM-A305F",
+  "chipset": "Exynos 7904",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A31",
+  "modelCode": "SM-A315F",
+  "chipset": "Helio P65",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A32",
+  "modelCode": "SM-A325F",
+  "chipset": "Helio G80",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A32 5G",
+  "modelCode": "SM-A326B",
+  "chipset": "Dimensity 720",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A33 5G",
+  "modelCode": "SM-A336B",
+  "chipset": "Exynos 1280",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A34 5G",
+  "modelCode": "SM-A346B",
+  "chipset": "Dimensity 1080",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A35 5G",
+  "modelCode": "SM-A356B",
+  "chipset": "Exynos 1380",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A36 5G",
+  "modelCode": "SM-A366B",
+  "chipset": "Snapdragon 6 Gen 3",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A50",
+  "modelCode": "SM-A505F",
+  "chipset": "Exynos 9610",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "U1–U8"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A51",
+  "modelCode": "SM-A515F",
+  "chipset": "Exynos 9611",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U8"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A51 5G",
+  "modelCode": "SM-A516B",
+  "chipset": "Exynos 980",
+  "androidLaunch": "Android 10",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A52",
+  "modelCode": "SM-A525F",
+  "chipset": "Snapdragon 720G",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A52 5G",
+  "modelCode": "SM-A526B",
+  "chipset": "Snapdragon 750G",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A52s 5G",
+  "modelCode": "SM-A528B",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A53 5G",
+  "modelCode": "SM-A536B",
+  "chipset": "Exynos 1280",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A54 5G",
+  "modelCode": "SM-A546B",
+  "chipset": "Exynos 1380",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A55 5G",
+  "modelCode": "SM-A556B",
+  "chipset": "Exynos 1480",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A56 5G",
+  "modelCode": "SM-A566B",
+  "chipset": "Exynos 1580",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A70",
+  "modelCode": "SM-A705F",
+  "chipset": "Snapdragon 675",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A71",
+  "modelCode": "SM-A715F",
+  "chipset": "Snapdragon 730",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A71 5G",
+  "modelCode": "SM-A716B",
+  "chipset": "Exynos 980",
+  "androidLaunch": "Android 10",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A72",
+  "modelCode": "SM-A725F",
+  "chipset": "Snapdragon 720G",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A73 5G",
+  "modelCode": "SM-A736B",
+  "chipset": "Snapdragon 778G",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy F13",
+  "modelCode": "SM-E135F",
+  "chipset": "Exynos 850",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy F14 5G",
+  "modelCode": "SM-E145F",
+  "chipset": "Exynos 1330",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy F15 5G",
+  "modelCode": "SM-E156B",
+  "chipset": "Dimensity 6100+",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy F23 5G",
+  "modelCode": "SM-E236B",
+  "chipset": "Snapdragon 750G",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy F54 5G",
+  "modelCode": "SM-E546B",
+  "chipset": "Exynos 1380",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy F55 5G",
+  "modelCode": "SM-E556B",
+  "chipset": "Snapdragon 7 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Z Flip3 5G",
+  "modelCode": "SM-F711B",
+  "chipset": "Snapdragon 888",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Z Flip4",
+  "modelCode": "SM-F721B",
+  "chipset": "Snapdragon 8+ Gen 1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Z Flip5",
+  "modelCode": "SM-F731B",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Z Flip6",
+  "modelCode": "SM-F741B",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Z Fold5",
+  "modelCode": "SM-F946B",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Z Fold6",
+  "modelCode": "SM-F956B",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S22 5G",
+  "modelCode": "SM-G901B",
+  "chipset": "Exynos 2200 / Snapdragon 8 Gen 1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S22+ 5G",
+  "modelCode": "SM-G906B",
+  "chipset": "Exynos 2200 / Snapdragon 8 Gen 1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S22 Ultra 5G",
+  "modelCode": "SM-G908B",
+  "chipset": "Exynos 2200 / Snapdragon 8 Gen 1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S21 FE 5G",
+  "modelCode": "SM-G990B",
+  "chipset": "Exynos 2100 / Snapdragon 888",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S21 5G",
+  "modelCode": "SM-G991B",
+  "chipset": "Exynos 2100 / Snapdragon 888",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S21+ 5G",
+  "modelCode": "SM-G996B",
+  "chipset": "Exynos 2100 / Snapdragon 888",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S21 Ultra 5G",
+  "modelCode": "SM-G998B",
+  "chipset": "Exynos 2100 / Snapdragon 888",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "U1–U7"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M13",
+  "modelCode": "SM-M135F",
+  "chipset": "Exynos 850",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M14 5G",
+  "modelCode": "SM-M145F",
+  "chipset": "Exynos 1330",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M15 5G",
+  "modelCode": "SM-M156B",
+  "chipset": "Dimensity 6100+",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M22",
+  "modelCode": "SM-M225F",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M32",
+  "modelCode": "SM-M325F",
+  "chipset": "Helio G80",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M34 5G",
+  "modelCode": "SM-M346B",
+  "chipset": "Exynos 1280",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M35 5G",
+  "modelCode": "SM-M356B",
+  "chipset": "Exynos 1380",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M53 5G",
+  "modelCode": "SM-M536B",
+  "chipset": "Dimensity 900",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M54 5G",
+  "modelCode": "SM-M546B",
+  "chipset": "Exynos 1380",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy M55 5G",
+  "modelCode": "SM-M556B",
+  "chipset": "Snapdragon 7 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Note20",
+  "modelCode": "SM-N980F",
+  "chipset": "Exynos 990 / Snapdragon 865+",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Note20 Ultra",
+  "modelCode": "SM-N985F",
+  "chipset": "Exynos 990 / Snapdragon 865+",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S23 FE",
+  "modelCode": "SM-S711B",
+  "chipset": "Exynos 2200 / Snapdragon 8 Gen 1",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U5"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S24 FE",
+  "modelCode": "SM-S721B",
+  "chipset": "Exynos 2400e",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U3"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S23",
+  "modelCode": "SM-S911B",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S23+",
+  "modelCode": "SM-S916B",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S23 Ultra",
+  "modelCode": "SM-S918B",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "U1–U6"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S24",
+  "modelCode": "SM-S921B",
+  "chipset": "Exynos 2400 / Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S24+",
+  "modelCode": "SM-S926B",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S24 Ultra",
+  "modelCode": "SM-S928B",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "U1–U4"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S25",
+  "modelCode": "SM-S931B",
+  "chipset": "Snapdragon 8 Elite",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S25+",
+  "modelCode": "SM-S936B",
+  "chipset": "Snapdragon 8 Elite",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S25 Ultra",
+  "modelCode": "SM-S938B",
+  "chipset": "Snapdragon 8 Elite",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "U1–U2"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Phantom V Fold",
+  "modelCode": "AD10",
+  "chipset": "Dimensity 9000+",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Phantom V Flip",
+  "modelCode": "AD11",
+  "chipset": "Dimensity 8050",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Pop 7",
+  "modelCode": "BF6",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 12 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark Go 2023",
+  "modelCode": "BF7",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 12 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark Go 2024 / Pop 8",
+  "modelCode": "BG6",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 20C",
+  "modelCode": "BG7",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 17",
+  "modelCode": "CG6",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 18",
+  "modelCode": "CH6",
+  "chipset": "Helio G88",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 20",
+  "modelCode": "CK6",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 30",
+  "modelCode": "CL6",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 30 5G",
+  "modelCode": "CL7",
+  "chipset": "Dimensity 7020",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 30 Pro 5G",
+  "modelCode": "CL8",
+  "chipset": "Dimensity 8200",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 40",
+  "modelCode": "CM5",
+  "chipset": "Helio G100",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 40 Pro",
+  "modelCode": "CM6",
+  "chipset": "Helio G100",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Camon 40 Pro 5G",
+  "modelCode": "CM7",
+  "chipset": "Dimensity 7300",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 4",
+  "modelCode": "KC8",
+  "chipset": "Helio A22",
+  "androidLaunch": "Android 9",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark Go 2020",
+  "modelCode": "KE5",
+  "chipset": "Helio A20",
+  "androidLaunch": "Android 10 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 7",
+  "modelCode": "KF6",
+  "chipset": "Helio A25",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 8C",
+  "modelCode": "KG5K",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 10C",
+  "modelCode": "KI5K",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 10 5G",
+  "modelCode": "KI8",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 20",
+  "modelCode": "KJ5",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 20 Pro",
+  "modelCode": "KJ7",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark Go 1",
+  "modelCode": "KL4",
+  "chipset": "Unisoc T615",
+  "androidLaunch": "Android 14 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 30C",
+  "modelCode": "KL5",
+  "chipset": "Helio G81",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark Go 2",
+  "modelCode": "KM4",
+  "chipset": "Unisoc T7250",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Spark 40 Pro",
+  "modelCode": "KM6",
+  "chipset": "Helio G100",
+  "androidLaunch": "Android 15",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Pova Neo",
+  "modelCode": "LE6",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Pova 4",
+  "modelCode": "LG6",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 12",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Pova 6 Neo",
+  "modelCode": "LI6",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Tecno Pova 6",
+  "modelCode": "LI7",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V20",
+  "modelCode": "V2025",
+  "chipset": "Snapdragon 720G",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y12s",
+  "modelCode": "V2026",
+  "chipset": "Helio P35",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y20",
+  "modelCode": "V2027",
+  "chipset": "Snapdragon 460",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y20s",
+  "modelCode": "V2029",
+  "chipset": "Snapdragon 460",
+  "androidLaunch": "Android 10",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V20 2021",
+  "modelCode": "V2040",
+  "chipset": "Snapdragon 730G",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y72 5G",
+  "modelCode": "V2041",
+  "chipset": "Dimensity 700",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y36",
+  "modelCode": "V2247",
+  "chipset": "Snapdragon 680",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y27",
+  "modelCode": "V2302",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "iQOO 12",
+  "modelCode": "V2307A",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y17s",
+  "modelCode": "V2310",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V30 Lite 5G",
+  "modelCode": "V2314",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y28 5G",
+  "modelCode": "V2315",
+  "chipset": "Dimensity 6020",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V29e 5G",
+  "modelCode": "V2317",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V30",
+  "modelCode": "V2318",
+  "chipset": "Snapdragon 7 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V30 Pro",
+  "modelCode": "V2319",
+  "chipset": "Dimensity 8200",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V40 SE 5G",
+  "modelCode": "V2337",
+  "chipset": "Snapdragon 4 Gen 2",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo T3x 5G",
+  "modelCode": "V2338",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V30e",
+  "modelCode": "V2339",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V40 Lite 5G",
+  "modelCode": "V2341",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y38 5G",
+  "modelCode": "V2343",
+  "chipset": "Snapdragon 4 Gen 2",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y03t",
+  "modelCode": "V2344",
+  "chipset": "Unisoc T612",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y18",
+  "modelCode": "V2345",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y28s 5G",
+  "modelCode": "V2346",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V40 Pro",
+  "modelCode": "V2347",
+  "chipset": "Dimensity 9200+",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V40",
+  "modelCode": "V2348",
+  "chipset": "Snapdragon 7 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y18e",
+  "modelCode": "V2350",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y28",
+  "modelCode": "V2352",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y58 5G",
+  "modelCode": "V2355",
+  "chipset": "Snapdragon 4 Gen 2",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo T3 Lite 5G",
+  "modelCode": "V2356",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y200 Pro 5G",
+  "modelCode": "V2401",
+  "chipset": "Snapdragon 695",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y300 Pro 5G",
+  "modelCode": "V2402",
+  "chipset": "Snapdragon 6 Gen 1",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo V40e",
+  "modelCode": "V2403",
+  "chipset": "Dimensity 7300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y03",
+  "modelCode": "V2406",
+  "chipset": "Helio G85",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Vivo Y28e 5G",
+  "modelCode": "V2407",
+  "chipset": "Dimensity 6300",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Blade A73",
+  "modelCode": "7060",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Axon 11",
+  "modelCode": "A2020",
+  "chipset": "Snapdragon 765G",
+  "androidLaunch": "Android 10",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Axon 30 5G",
+  "modelCode": "A2022",
+  "chipset": "Snapdragon 870",
+  "androidLaunch": "Android 11",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Axon 40 Ultra",
+  "modelCode": "A2023P",
+  "chipset": "Snapdragon 8 Gen 1",
+  "androidLaunch": "Android 12",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Blade A71",
+  "modelCode": "A7030",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 11",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Nubia Flip",
+  "modelCode": "NX302J",
+  "chipset": "Snapdragon 7 Gen 1",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Nubia Z60 Ultra",
+  "modelCode": "NX721J",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Nubia RedMagic 8 Pro",
+  "modelCode": "NX729J",
+  "chipset": "Snapdragon 8 Gen 2",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Nubia RedMagic 9 Pro",
+  "modelCode": "NX769J",
+  "chipset": "Snapdragon 8 Gen 3",
+  "androidLaunch": "Android 14",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Nubia RedMagic 10 Pro",
+  "modelCode": "NX789J",
+  "chipset": "Snapdragon 8 Elite",
+  "androidLaunch": "Android 15",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Blade A34",
+  "modelCode": "Z2352",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 13 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "ZTE",
+  "name": "ZTE Blade V50 Vita",
+  "modelCode": "Z2450",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A58 Pro",
+  "modelCode": "A661W",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A60",
+  "modelCode": "A662L",
+  "chipset": "Unisoc SC9832E",
+  "androidLaunch": "Android 12 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A60s",
+  "modelCode": "A662LM",
+  "chipset": "Unisoc SC9832E",
+  "androidLaunch": "Android 12 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A05s",
+  "modelCode": "A663L",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 12 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A70",
+  "modelCode": "A665L",
+  "chipset": "Unisoc T603",
+  "androidLaunch": "Android 13 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P55",
+  "modelCode": "A666L",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A50",
+  "modelCode": "A667L",
+  "chipset": "Unisoc T603",
+  "androidLaunch": "Android 14 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel A80",
+  "modelCode": "A667LP",
+  "chipset": "Unisoc T603",
+  "androidLaunch": "Android 14 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel Vision 1 Pro",
+  "modelCode": "L6502",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 10 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P37",
+  "modelCode": "P651W",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 10 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P55 5G",
+  "modelCode": "P661N",
+  "chipset": "Dimensity 6080",
+  "androidLaunch": "Android 13",
+  "network": "5G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P40",
+  "modelCode": "P662L",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 12 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P65",
+  "modelCode": "P671L",
+  "chipset": "Unisoc T606",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel Power 70",
+  "modelCode": "P673L",
+  "chipset": "Helio G50 Ultimate",
+  "androidLaunch": "Android 14",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P37 Pro",
+  "modelCode": "P681L",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 10 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel P38 Pro",
+  "modelCode": "P682L",
+  "chipset": "Unisoc SC9863A",
+  "androidLaunch": "Android 11 Go",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel S23+",
+  "modelCode": "S665L",
+  "chipset": "Unisoc T616",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel RS4",
+  "modelCode": "S666LN",
+  "chipset": "Helio G99",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel S24",
+  "modelCode": "S685LN",
+  "chipset": "Helio G91",
+  "androidLaunch": "Android 13",
+  "network": "4G",
+  "bitRange": "—"
+ },
+ {
+  "brand": "itel",
+  "name": "itel S16",
+  "modelCode": "W6502",
+  "chipset": "Unisoc SC7731E",
+  "androidLaunch": "Android 10 Go",
+  "network": "4G",
+  "bitRange": "—"
+ }
+]

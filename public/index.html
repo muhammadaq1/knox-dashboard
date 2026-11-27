@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knox — Mobile Technician Dashboard</title>
+<style>
+:root{--bg:#0f1420;--card:#1a2233;--card2:#232e45;--text:#eef2f8;--muted:#9fb0c9;--accent:#ffb020;--line:#2e3c58;--good:#2fbf71;--warn:#ffb020;--bad:#8a97ad}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1020px;margin:0 auto;padding:14px}
+h1{font-size:21px;margin:4px 0 2px}.sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+label{font-size:12px;color:var(--muted);display:block;margin:8px 0 4px}
+input,select{width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-size:15px}
+.sugg{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:6px}
+.sugg button{display:flex;width:100%;gap:8px;align-items:center;background:var(--card2);color:var(--text);border:0;border-bottom:1px solid var(--line);padding:10px;text-align:left;cursor:pointer;font-size:14px}
+.sugg button:last-child{border-bottom:0}
+.badge{display:inline-flex;align-items:center;justify-content:center;font-weight:800;border-radius:8px;padding:3px 8px;font-size:11px;color:#fff;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{border:1px solid var(--line);background:var(--card2);color:var(--text);border-radius:999px;padding:7px 11px;font-size:13px;cursor:pointer}
+.chip.on{background:var(--accent);color:#1a1200;border-color:var(--accent);font-weight:700}
+.jobs{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.job{border:1px solid var(--line);background:var(--card2);color:var(--text);border-radius:12px;padding:12px 8px;font-size:14px;cursor:pointer;font-weight:600}
+.job.on{background:var(--accent);color:#1a1200;border-color:var(--accent)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tool{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card2)}
+.tool .head{padding:10px;color:#fff;font-weight:800;font-size:15px}
+.tool .body{padding:10px;font-size:13px}
+.verdict{font-weight:700}.v-good{color:var(--good)}.v-likely{color:var(--warn)}.v-none{color:var(--bad)}
+a{color:#7cc4ff;font-size:13px;word-break:break-all}
+.src{border-top:1px solid var(--line);padding:8px 0}.src:first-of-type{border-top:0}
+.src .t{font-weight:600;font-size:14px}.src .s{color:var(--muted);font-size:12.5px}
+.steps{margin:6px 0 0 18px;padding:0;font-size:13px}.steps li{margin:3px 0}
+.tag{display:inline-block;background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:2px 7px;font-size:11.5px;margin:2px 2px 0 0;color:var(--muted)}
+.btn{background:var(--accent);color:#1a1200;border:0;border-radius:10px;padding:11px 14px;font-weight:700;cursor:pointer;font-size:14px}
+.btn.ghost{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+.spin{display:inline-block;width:16px;height:16px;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.mut{color:var(--muted);font-size:12.5px}
+.hidden{display:none}
+@media (max-width:640px){.tools{grid-template-columns:1fr 1fr}.tool .head{font-size:13px;padding:8px}.wrap{padding:10px}h1{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🔧 Knox — Mobile Technician Dashboard</h1>
+  <div class="sub" id="catLine">Loading catalog…</div>
+
+  <div class="card">
+    <label>Your tools — solutions are checked against these 4 only, latest support first</label>
+    <div class="chips" id="toolStrip"></div>
+    <label>Device model — start typing, e.g. <b>a01</b></label>
+    <input id="q" placeholder="Type model code or name — SM-A016F, a01, Reno12…" autocomplete="off">
+    <div class="sugg hidden" id="sugg"></div>
+    <div class="chips" id="brandChips"></div>
+  </div>
+
+  <div class="card hidden" id="deviceCard"></div>
+
+  <div class="card" id="jobCard">
+    <label>Problem — tap one and the solution loads automatically (no Find button)</label>
+    <div class="jobs" id="jobChips"></div>
+    <div class="grid2">
+      <div><label>Security patch</label><select id="patch"></select></div>
+      <div id="bitWrap"><label>Binary Bit (Samsung only)</label><select id="bit"></select></div>
+    </div>
+    <div class="mut" style="margin-top:8px">Network (4G/5G) comes from the model itself.</div>
+  </div>
+
+  <div class="card hidden" id="results"></div>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center"><b>Bench jobs</b><button class="btn ghost" id="saveJob">Save current as bench job</button></div>
+    <div id="jobList" class="mut" style="margin-top:8px">No bench jobs yet.</div>
+  </div>
+
+  <div class="card">
+    <b>Latest from the bench</b> <span class="mut" id="feedTime"></span>
+    <div id="feed"></div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const BRAND_COLORS = {Samsung:'#1428a0',Oppo:'#01865a',Vivo:'#415fff',itel:'#e4002b',Honor:'#111',Huawei:'#cf0a2c',Realme:'#ffc915',Tecno:'#00a0e9',ZTE:'#005aaa',Infinix:'#8dc63f','Google Pixel':'#4285f4'};
+const TOOLS = [
+ {name:'UnlockTool',color:'#0b3d91',sub:'UnlockTool.net'},
+ {name:'Pandora',color:'#111111',sub:'Z3X Pandora'},
+ {name:'Chimera Pro',color:'#e8590c',sub:'ChimeraTool Pro'},
+ {name:'F64 Ultra',color:'#212529',sub:'Flash64 Box'}];
+const JOBTYPES = ['FRP','MDM','KG','Bootloader','Firmware','Network Unlock','Dead/Brick'];
+let device = null, jobType = null, brandFilter = null, debounce = null, runSeq = 0;
+
+function badge(brand){ const c = BRAND_COLORS[brand]||'#555'; const txtColor = brand==='Realme' ? '#111':'#fff'; return '<span class="badge" style="background:'+c+';color:'+txtColor+'">'+brand+'</span>'; }
+function esc(s){ return String(s||'').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+
+$('#toolStrip').innerHTML = TOOLS.map(t=>'<span class="badge" style="background:'+t.color+'">'+t.name+'</span>').join(' ');
+$('#jobChips').innerHTML = JOBTYPES.map(j=>'<button class="job" data-j="'+j+'">'+j+'</button>').join('');
+document.querySelectorAll('.job').forEach(b=>b.onclick=()=>{ jobType=b.dataset.j; document.querySelectorAll('.job').forEach(x=>x.classList.toggle('on',x===b)); autoRun(); });
+
+(function fillPatch(){ const sel=$('#patch'); const opts=['<option value="">Any / not sure</option>']; const now=new Date(); for(let i=0;i<26;i++){ const d=new Date(now.getFullYear(),now.getMonth()-i,1); const v=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'); opts.push('<option value="'+v+'">'+v+'</option>'); } sel.innerHTML=opts.join(''); })();
+(function fillBit(){ const sel=$('#bit'); let o='<option value="">Any bit</option>'; for(let i=1;i<=9;i++){ o+='<option value="U'+i+'">U'+i+'</option><option value="S'+i+'">S'+i+'</option>'; } sel.innerHTML=o; })();
+$('#patch').onchange = autoRunDebounced; $('#bit').onchange = autoRunDebounced;
+
+async function loadCatalog(q){
+  const r = await fetch('/api/catalog?q='+encodeURIComponent(q||'')+(brandFilter?('&brand='+encodeURIComponent(brandFilter)):''));
+  const data = await r.json();
+  $('#catLine').textContent = data.total + ' models in catalog — Samsung shows Binary Bit, other brands show Security Patch only.';
+  const chips = $('#brandChips');
+  if(!chips.dataset.done){ chips.dataset.done=1; chips.innerHTML = '<button class="chip on" data-b="">All brands</button>' + Object.entries(data.brandCounts).map(([b,n])=>'<button class="chip" data-b="'+esc(b)+'">'+badge(b)+'&nbsp;'+n+'</button>').join('');
+    chips.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{ brandFilter=c.dataset.b||null; chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c)); loadCatalog($('#q').value).then(showSugg); }); }
+  return data;
+}
+function showSugg(data){
+  const box = $('#sugg'); const q = $('#q').value.trim();
+  if(!q && !brandFilter){ box.classList.add('hidden'); box.innerHTML=''; return; }
+  const list = (data.devices||[]).slice(0,12);
+  if(!list.length){ box.innerHTML='<button disabled>No model found in catalog</button>'; box.classList.remove('hidden'); return; }
+  box.innerHTML = list.map((d,i)=>'<button data-i="'+i+'">'+badge(d.brand)+'<span><b>'+esc(d.modelCode)+'</b> — '+esc(d.name)+'<br><span class="mut">'+esc(d.chipset)+' · '+esc(d.network)+' · '+esc(d.androidLaunch)+'</span></span></button>').join('');
+  box.classList.remove('hidden');
+  box.querySelectorAll('button[data-i]').forEach(b=>b.onclick=()=>pickDevice(list[+b.dataset.i]));
+}
+$('#q').addEventListener('input', ()=>{ clearTimeout(debounce); debounce=setTimeout(async()=>{ const d=await loadCatalog($('#q').value.trim()); showSugg(d); },180); });
+
+function pickDevice(d){
+  device = d; $('#q').value = d.modelCode; $('#sugg').classList.add('hidden');
+  const isSam = d.brand==='Samsung';
+  $('#bitWrap').style.display = isSam ? '' : 'none';
+  if(!isSam) $('#bit').value='';
+  $('#deviceCard').classList.remove('hidden');
+  $('#deviceCard').innerHTML = '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">'+badge(d.brand)+'<b style="font-size:17px">'+esc(d.name)+'</b><span class="mut">'+esc(d.modelCode)+'</span></div>'
+    + '<div style="margin-top:8px"><span class="tag">Chipset: '+esc(d.chipset)+'</span><span class="tag">'+esc(d.network)+'</span><span class="tag">'+esc(d.androidLaunch)+'</span>'
+    + (isSam ? '<span class="tag">Bit range: '+esc(d.bitRange)+'</span>' : '<span class="tag">Security Patch only — no Binary Bit for '+esc(d.brand)+'</span>') + '</div>';
+  autoRun();
+}
+function autoRunDebounced(){ clearTimeout(debounce); debounce=setTimeout(autoRun, 650); }
+async function autoRun(force){
+  if(!device || !jobType) return;
+  const seq = ++runSeq;
+  const box = $('#results'); box.classList.remove('hidden');
+  box.innerHTML = '<span class="spin"></span> Background check running — GSM forums, Facebook community, YouTube, your 4 tools…';
+  box.scrollIntoView({behavior:'smooth', block:'start'});
+  try{
+    const body = { modelCode: device.modelCode, deviceName: device.name, brand: device.brand, job: jobType, patch: $('#patch').value, bit: device.brand==='Samsung' ? $('#bit').value : '', force: !!force };
+    const r = await fetch('/api/check', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+    const data = await r.json();
+    if(seq !== runSeq) return;
+    renderResults(data);
+  }catch(e){ if(seq===runSeq) box.innerHTML = 'Check failed — try Re-run.'; }
+}
+function vClass(v){ return v.startsWith('Supports') ? 'v-good' : v.startsWith('Likely') ? 'v-likely' : 'v-none'; }
+function renderResults(d){
+  const box = $('#results');
+  let h = '<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>'+esc(d.deviceLabel)+' · '+esc(d.job)+'</b><button class="btn ghost" id="rerun">Re-run live</button></div>';
+  h += '<div class="mut">Background checked: '+new Date(d.checkedAt).toLocaleString()+(d.cached?' · from cache':' · live')+' · Query: '+esc(d.combo)+'</div>';
+  h += '<div class="tools" style="margin-top:10px">' + d.tools.map(t=>'<div class="tool"><div class="head" style="background:'+t.color+'">'+esc(t.tool)+' <span style="font-weight:400;font-size:12px">'+esc(t.sub)+'</span></div><div class="body"><div class="verdict '+vClass(t.verdict)+'">'+esc(t.verdict)+'</div>'
+    + (t.evidence ? '<div style="margin-top:5px">'+esc(t.evidence.title)+'<br><a href="'+esc(t.evidence.link)+'" target="_blank" rel="noopener">Open evidence</a></div>' : '<div class="mut" style="margin-top:5px">No evidence found in latest updates.</div>')
+    + '<div style="margin-top:5px"><a href="'+esc(t.searchUrl)+'" target="_blank" rel="noopener">Search this tool for this combo</a></div></div></div>').join('') + '</div>';
+  const srcList = (arr, empty) => arr && arr.length ? arr.map(r=>'<div class="src"><div class="t">'+esc(r.title)+'</div><div class="s">'+esc(r.snippet||'')+'</div><a href="'+esc(r.link)+'" target="_blank" rel="noopener">'+esc(r.link)+'</a></div>').join('') : '<div class="mut">'+empty+'</div>';
+  h += '<h3 style="margin:14px 0 4px">GSM forums</h3>' + srcList(d.sources.gsm, 'No forum thread found for this exact combo yet.');
+  h += '<h3 style="margin:14px 0 4px">Facebook community</h3>' + srcList(d.sources.facebook, 'No public Facebook community result found. Private groups are not accessed — open Facebook and search the combo there.');
+  h += '<h3 style="margin:14px 0 4px">YouTube — latest</h3>' + (d.sources.youtube.length ? d.sources.youtube.map(v=>{
+      let s = '<div class="src"><div class="t">'+esc(v.title)+'</div>';
+      if(v.transcriptStatus==='found'){ s += '<div class="s">Transcript found — steps below are summarised from the video transcript only:</div><ol class="steps">'+v.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'; }
+      else { s += '<div class="s"><b>No transcript — watch manually.</b> Only the title + link are shown; no steps are invented.</div>'; }
+      s += '<a href="'+esc(v.link)+'" target="_blank" rel="noopener">Watch on YouTube</a></div>'; return s; }).join('') : '<div class="mut">No YouTube result found for this exact combo yet.</div>');
+  box.innerHTML = h;
+  $('#rerun').onclick = ()=>autoRun(true);
+}
+
+async function loadJobs(){
+  try{ const r = await fetch('/api/jobs'); const list = await r.json();
+    $('#jobList').innerHTML = list.length ? list.map(j=>'<div class="src"><div class="t">'+esc(j.brand||'')+' '+esc(j.deviceName||'')+' '+esc(j.modelCode||'')+' — '+esc(j.job||'')+'</div><div class="s">Patch: '+esc(j.patch||'any')+(j.bit?(' · Bit: '+esc(j.bit)):'')+' · Status: '+esc(j.status)+'</div><button class="btn ghost" data-done="'+j.id+'">Mark done</button> <button class="btn ghost" data-del="'+j.id+'">Delete</button></div>').join('') : 'No bench jobs yet.';
+    document.querySelectorAll('[data-done]').forEach(b=>b.onclick=async()=>{ await fetch('/api/jobs/'+b.dataset.done,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({status:'done'})}); loadJobs(); });
+    document.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{ await fetch('/api/jobs/'+b.dataset.del,{method:'DELETE'}); loadJobs(); });
+  }catch(e){ $('#jobList').textContent='Bench jobs unavailable right now.'; }
+}
+$('#saveJob').onclick = async ()=>{ if(!device||!jobType){ alert('Pick a model and a problem first.'); return; }
+  await fetch('/api/jobs',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({brand:device.brand,deviceName:device.name,modelCode:device.modelCode,job:jobType,patch:$('#patch').value,bit:device.brand==='Samsung'?$('#bit').value:''})}); loadJobs(); };
+
+async function loadFeed(){
+  try{ const r = await fetch('/api/feed'); const f = await r.json();
+    $('#feedTime').textContent = f.updatedAt ? '· updated ' + new Date(f.updatedAt).toLocaleString() : '';
+    $('#feed').innerHTML = f.items && f.items.length ? f.items.slice(0,12).map(i=>'<div class="src"><div class="t"><span class="tag">'+esc(i.lane)+'</span> '+esc(i.title)+'</div><a href="'+esc(i.link)+'" target="_blank" rel="noopener">'+esc(i.link)+'</a></div>').join('') : '<div class="mut">Feed is warming up — check back in a minute.</div>';
+  }catch(e){ $('#feed').innerHTML='<div class="mut">Feed unavailable right now.</div>'; }
+}
+loadCatalog(''); loadJobs(); loadFeed();
+</script>
+</body>
+</html>
